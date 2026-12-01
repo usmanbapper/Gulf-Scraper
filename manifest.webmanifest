@@ -1,0 +1,12 @@
+{
+  "name": "Gulf Teaching Jobs",
+  "short_name": "Gulf Jobs",
+  "description": "Private teaching jobs dashboard for the UAE and Saudi Arabia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102a43",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
